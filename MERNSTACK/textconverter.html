@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>TEXT CONVERTER</h1>
+    <textarea name="" id="content" rows="15" cols="60"></textarea>
+    <br><br>
+    <button onclick="convertuppercase()">CONVERTOUPPERCASE</button>
+    <button onclick="convertlowercase()">CONVERTOLOWER</button>
+    <button onclick="countwords()">COUNTWORDS</button>
+
+    <script>
+        let text=document.getElementById("content")
+        function convertuppercase()
+        {
+            text.value=text.value.toUpperCase();
+        }
+        function convertlowercase()
+        {
+            text.value=text.value.toLowerCase();
+        }
+        function countwords()
+        {
+           let wordcount="";
+           text.value=wordcount.trim().split("").length;
+        }
+    </script>
+    
+
+    
+</body>
+</html>

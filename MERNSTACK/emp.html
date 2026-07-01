@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>emplyoee detail</h1>
+    <input type="text" name="" id="name" placeholder="enter name">
+    <br><br>
+    <input type="number" name="" id="emono" placeholder="enter empno">
+    <input type="timing" name="" id="timing" placeholder="enter timing">
+    <button onclick="getdata()">SUBMIT</button>
+    <h1 id="msg"></h1>
+    <script>
+        let user="admin"
+        let pass="admin123"
+        function getdata()
+        {
+            var msg=document.getElementById("msg")
+            var a=document.getElementById("name")
+            var b=document.getElementById("empno")
+            var c=document.getElementById("timing")
+            var time=Number(c.value)
+            if(time<=12)
+        {
+            msg.innerHTML="GOOD MORNING"
+        }
+        else if(time<=17)
+        {
+            msg.innerHTML="GOOD AFTERNOON"
+        }
+        else if(time<=20)
+        {
+            msg.innerHTML="GOOD EVENING "
+        }
+        else
+        {
+            msg.innerHTML="GOOD NIGHT"
+        
+        }
+        }
+        
+    </script>
+
+</body>
+</html>
+</body>
+</html>

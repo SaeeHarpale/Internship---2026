@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>AMAZON LITE</h1>
+    <label for="">ENTER PRODUCT PRICE</label>
+   <input type="number" name="" id="price">
+   <br><br>
+   <label for="">ENTER PRODUCT QUANTITY</label>
+   <input type="number" name="" id="qn">
+   <br><br>
+   <button onclick="getbill()">CALCULATE BILL</button>
+   <br><br>
+   <button onclick="getdiscount1()">APPLY 10% DISCOUNT</button>
+   <button onclick="getdiscount2()">APPLY 20% DISCOUNT</button>
+   <button onclick="getdiscount3()">APPLY 30% DISCOUNT</button>
+   <h2 id="result"></h2>
+   <script>
+     var price=document.getElementById("price");
+     var qn=document.getElementById("qn");
+     var result=document.getElementById("result");
+     let totalbill=0
+     function getbill()
+     {
+        totalbill=(price.value)*(qn.value);
+        result.innerHTML="TOTAL BILL="+totalbill;
+     }
+
+   function getdiscount1()
+   {
+    if(totalbill>1000)
+   {
+    let discount=totalbill*0.10
+    result.innerHTML="Total Bill:"+totalbill+
+    "<br>Discount 10%:"+discount+
+    "<br>Final bill:"+(totalbill-discount)+
+    "<br><button>PROCEED TO PAY</button>"
+   }
+   else
+   {
+    alert("add item worth "+(1000-totalbill)+"to your cart")
+   }
+   }
+
+   function getdiscount2()
+   {
+    if(totalbill>2000)
+   {
+    let discount=totalbill*0.20
+    result.innerHTML="Total Bill:"+totalbill+
+    "<br>Discount 20%:"+discount+
+    "<br>Final bill:"+(totalbill-discount)+
+    "<br><button>PROCEED TO PAY</button>"
+   }
+   else
+   {
+    alert("add item worth "+(2000-totalbill)+"to your cart")
+   }
+   }
+
+   function getdiscount3()
+   {
+    if(totalbill>3000)
+   {
+    let discount=totalbill*0.30
+    result.innerHTML="Total Bill:"+totalbill+
+    "<br>Discount 30%:"+discount+
+    "<br>Final bill:"+(totalbill-discount)+
+    "<br><button>PROCEED TO PAY</button>"
+   }
+   else
+   {
+    alert("add item worth "+(3000-totalbill)+"to your cart")
+   }
+   }
+   </script>
+</body>
+</html>

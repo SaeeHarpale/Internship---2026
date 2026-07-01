@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OTP Login Form</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:350px;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+h2{
+    text-align:center;
+    color:#333;
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#007bff;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+#otpSection{
+    display:none;
+}
+
+.message{
+    text-align:center;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.success{
+    color:green;
+}
+
+.error{
+    color:red;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Login Form</h2>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="generateOTP()">Login</button>
+
+    <div id="otpSection">
+        <input type="text" id="otpInput" placeholder="Enter OTP">
+        <button onclick="verifyOTP()">Verify OTP</button>
+    </div>
+
+    <div id="message" class="message"></div>
+</div>
+
+<script>
+const validUsername = "saee";
+const validPassword = "saee123";
+let generatedOTP = "";
+
+function generateOTP() {
+
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
+    const message = document.getElementById("message");
+
+    if(username === validUsername && password === validPassword){
+
+        generatedOTP = Math.floor(100000 + Math.random() * 900000).toString();
+
+        alert("Generated OTP: " + generatedOTP);
+
+        document.getElementById("otpSection").style.display = "block";
+
+        message.innerHTML = "OTP Generated Successfully";
+        message.className = "message success";
+
+    } else {
+
+        message.innerHTML = "Invalid Username or Password";
+        message.className = "message error";
+    }
+}
+
+function verifyOTP(){
+
+    const enteredOTP = document.getElementById("otpInput").value;
+    const message = document.getElementById("message");
+
+    if(enteredOTP === generatedOTP){
+
+        message.innerHTML = "✅ Login Successful";
+        message.className = "message success";
+
+    } else {
+
+        message.innerHTML = "❌ Login Unsuccessful";
+        message.className = "message error";
+    }
+}
+</script>
+
+</body>
+</html>

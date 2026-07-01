@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flower Animation</title>
+
+    <style>
+        body{
+            margin:0;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            background:linear-gradient(to right,#74ebd5,#ACB6E5);
+        }
+
+        .flower{
+            width:150px;
+            height:150px;
+            position:relative;
+            animation:rotateFlower 5s linear infinite;
+        }
+
+        .petal{
+            width:80px;
+            height:80px;
+            background:hotpink;
+            position:absolute;
+            border-radius:20px;
+        }
+
+        .one{
+            top:0;
+            left:35px;
+            transform:rotate(45deg);
+        }
+
+        .two{
+            bottom:0;
+            left:35px;
+            transform:rotate(45deg);
+        }
+
+        .three{
+            top:35px;
+            left:0;
+            transform:rotate(45deg);
+        }
+
+        .four{
+            top:35px;
+            right:0;
+            transform:rotate(45deg);
+        }
+
+        .center{
+            width:40px;
+            height:40px;
+            background:yellow;
+            border-radius:50%;
+            position:absolute;
+            top:55px;
+            left:55px;
+        }
+
+        @keyframes rotateFlower{
+            from{
+                transform:rotate(0deg);
+            }
+            to{
+                transform:rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="flower">
+    <div class="petal one"></div>
+    <div class="petal two"></div>
+    <div class="petal three"></div>
+    <div class="petal four"></div>
+    <div class="center"></div>
+</div>
+
+</body>
+</html>

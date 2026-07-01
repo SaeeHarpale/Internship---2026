@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BookHub</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ffe5ec,#e0f7fa,#f3e5f5);
+}
+
+/* Navbar */
+
+nav{
+    background:linear-gradient(90deg,#ff6b6b,#ff9f43,#ffd93d,#6bcB77,#4d96ff,#845ef7);
+    padding:18px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.logo{
+    color:white;
+    font-size:32px;
+    font-weight:bold;
+}
+
+ul{
+    list-style:none;
+}
+
+ul li{
+    display:inline-block;
+    margin-left:25px;
+}
+
+ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    padding:10px 18px;
+    border-radius:25px;
+    transition:.3s;
+}
+
+ul li a:hover{
+    background:white;
+    color:#ff4d6d;
+}
+
+/* Books */
+
+.books{
+    text-align:center;
+    margin-top:50px;
+}
+
+.books h1{
+    color:#444;
+    margin-bottom:30px;
+}
+
+.book{
+    display:inline-block;
+    width:180px;
+    background:white;
+    margin:15px;
+    padding:15px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.book:hover{
+    transform:translateY(-10px) scale(1.05);
+}
+
+.book img{
+    width:100%;
+    height:250px;
+    border-radius:15px;
+}
+
+.book h3{
+    margin-top:12px;
+    color:#444;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+    <div class="logo">📚 BookHub</div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Books</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="books">
+
+<h1>📖 Famous Books</h1>
+
+<div class="book">
+<img src="https://covers.openlibrary.org/b/isbn/9780747532743-L.jpg">
+<h3>Harry Potter</h3>
+</div>
+
+<div class="book">
+<img src="https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg">
+<h3>The Alchemist</h3>
+</div>
+
+<div class="book">
+<img src="https://covers.openlibrary.org/b/isbn/9781847941831-L.jpg">
+<h3>Atomic Habits</h3>
+</div>
+
+<div class="book">
+<img src="https://covers.openlibrary.org/b/isbn/9781612680194-L.jpg">
+<h3>Rich Dad Poor Dad</h3>
+</div>
+
+<div class="book">
+<img src="https://covers.openlibrary.org/b/isbn/9780261103344-L.jpg">
+<h3>The Hobbit</h3>
+</div>
+
+<div class="book">
+<img src="https://covers.openlibrary.org/b/isbn/9788170623028-L.jpg">
+<h3>Wings of Fire</h3>
+</div>
+
+</section>
+
+</body>
+</html>

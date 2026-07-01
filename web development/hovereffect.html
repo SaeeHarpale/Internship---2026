@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pastel Color Boxes</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#f9fafb,#e8f0ff);
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(3,170px);
+    gap:30px;
+}
+
+.box{
+    height:170px;
+    border-radius:20px;
+    transition:0.4s ease;
+    cursor:pointer;
+}
+
+/* Pastel Colors */
+
+.box:nth-child(1){
+    background:rgb(205, 77, 77);
+}
+
+.box:nth-child(2){
+    background:rgb(97, 222, 97);
+}
+
+.box:nth-child(3){
+    background:#60a1d2;
+}
+
+.box:nth-child(4){
+    background:#dfce71;
+}
+
+.box:nth-child(5){
+    background:#b07be2;
+}
+
+.box:nth-child(6){
+    background:#fec57f;
+}
+
+/* Hover Animation */
+
+.box:hover{
+    transform:translateY(-12px) scale(1.05);
+}
+
+/* Soft Shadows */
+
+.box:nth-child(1):hover{
+    box-shadow:0 15px 35px rgba(255,179,186,0.8);
+}
+
+.box:nth-child(2):hover{
+    box-shadow:0 15px 35px rgba(186,255,201,0.8);
+}
+
+.box:nth-child(3):hover{
+    box-shadow:0 15px 35px rgba(186,225,255,0.8);
+}
+
+.box:nth-child(4):hover{
+    box-shadow:0 15px 35px rgba(255,243,176,0.8);
+}
+
+.box:nth-child(5):hover{
+    box-shadow:0 15px 35px rgba(230,204,255,0.8);
+}
+
+.box:nth-child(6):hover{
+    box-shadow:0 15px 35px rgba(255,214,165,0.8);
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+</div>
+
+</body>
+</html>
